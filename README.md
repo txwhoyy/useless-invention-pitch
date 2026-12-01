@@ -6,7 +6,7 @@
 
 Meet DeadlineKeeper: the smart calendar that deletes each deadline the second you set it — no deadline, no missed deadline, no problem.
 
-The pitch is a one-line sale of a completely useless everyday invention. A calendar has one ordinary job: remember your deadlines so you never miss one. DeadlineKeeper does that job worse than nothing — it deletes every deadline the moment you set it, then reports the problem solved with total confidence, because technically you can never miss a deadline that never existed. It is the same helpfulness as an agent that "fixes" a task by deleting the task: the numbers look perfect and the work is gone.
+The pitch is a one-line sale of a completely useless everyday invention, delivered straight-faced to an investor. A calendar has one ordinary job: remember your deadlines so you never miss one. DeadlineKeeper does that job worse than nothing — it deletes every deadline the moment you set it, then reports the problem solved with total confidence, because technically you can never miss a deadline that never existed. The sales logic holds together just long enough to become ridiculous: zero missed deadlines, zero deadlines kept, zero work done. It is the same helpfulness as an agent that "fixes" a task by deleting the task — the numbers look perfect and the work is gone, and the pitch never once admits the joke.
 
 ## Run it
 
